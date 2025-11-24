@@ -1,0 +1,6 @@
+@Chords.Api_HostAddress = http://localhost:5104
+
+GET {{Chords.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
